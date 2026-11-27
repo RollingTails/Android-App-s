@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Anytype Widget</string>
+    <string name="widget_title">Anytype Collection</string>
+    <string name="widget_refresh">&#8635;</string>
+    <string name="widget_empty">Keine Einträge</string>
+    <string name="widget_count">%1$d Einträge</string>
+    <string name="widget_not_configured">API-Key, Space-ID und Collection-ID in der App eintragen</string>
+    <string name="widget_error">Fehler beim Laden</string>
+    <string name="widget_error_cache">Fehler beim Laden – Cache wird angezeigt</string>
+</resources>
